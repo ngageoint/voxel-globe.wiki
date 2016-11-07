@@ -1,7 +1,7 @@
 # TL;DR
 
 1. Install Docker, git, and git-lfs (and Nvidia drivers and nvidia-docker in Linux)
-2. `git clone --recursive git@github.com:visionsystemsinc/voxel_globe.git`
+2. `git clone --recursive https://github.com/ngageoint/voxel-globe.git`
 3. `cd voxel_globe`
 4. `./just install`
 5. `./just start`
@@ -151,19 +151,19 @@ Linux, Windows, and Mac are supported for running the VoxelGlobe Server. Many of
 
 - The easiest way to clone is to
 
-        git clone --recursive git@github.com:visionsystemsinc/voxel_globe.git
+        git clone --recursive https://github.com/ngageoint/voxel-globe.git
 
 - The quickest way to clone is to
 
-        GIT_LFS_SKIP_SMUDGE=1 git clone --recursive git@github.com:visionsystemsinc/voxel_globe.git
+        GIT_LFS_SKIP_SMUDGE=1 git clone --recursive https://github.com/ngageoint/voxel-globe.git
         cd voxel_globe
         git lfs pull
 
-- If you are not set up to do ssh checkout (on github and bitbucket), you can switch the submodules over to http
+- If you prefer to use ssh checkout (on github and bitbucket), you can switch the submodules over to ssh
 
-        git clone http://github.com/visionsystemsinc/voxel_globe.git
+        git clone git@github.com:ngageoint/voxel-globe.git
         cd voxel_globe
-        ./just http-submodules
+        ./just ssh-submodules
         git submodule init
         git submodule update
 
